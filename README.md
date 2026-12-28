@@ -1,6 +1,9 @@
 # FamilyAlbum-Tools
 Various tools I've built to help with download/backup, import, migration, etc from Mitene FamilyAlbum. We are not big social media people, so when our son was born, we didn't want to be those people who posted 5000 pics of their kid(s) every single day. I did some research and we ended up creating a FamilyAlbum account. Family Album is an app created by Mitene. This solution works great for us, and we still use it, primarily because the family is familiar with it and it works well.
 
+## AI
+Yes, I use AI. I am proficient with PowerShell so that is the way I lean usually, because I understand it and can catch issues before testing. That said, everything in this repo is written 100% by AI with my guidance. **USE AT YOUR OWN RISK**
+
 As a techie, I've always had my issues with it.
 
 - Is it really much different than uploading photos to Google Photos or iCloud?
